@@ -1,5 +1,5 @@
 [project]
-name = "daisys-mcp"
+name = "iflow-mcp_daisys-ai-daisys-mcp"
 version = "1.0.3"
 description = "Daisys MCP Server"
 authors = [
@@ -20,7 +20,7 @@ dependencies = [
     "wave>=0.0.2",
 ]
 [project.scripts]
-daisys-mcp = "daisys_mcp.server:main"
+iflow-mcp_daisys-ai-daisys-mcp = "daisys_mcp.server:main"
 
 [project.optional-dependencies]
 dev = [
